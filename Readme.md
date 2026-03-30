@@ -1,4 +1,4 @@
-# Power BI Project – Stock Market Dashboard
+# Stock Market Dashboard
 
 ## Description
 
